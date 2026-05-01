@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unique Hand Crafted India — Handmade Crochet Shop</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Playfair Display (headings) + Nunito (body) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#" onclick="showPage('home')">
+      <span class="logo-yarn">🧶</span>
+      <span class="logo-text">Unique Hand Crafted <em>India</em></span>
+    </a>
+
+    <!-- Hamburger for mobile -->
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#" onclick="showPage('home')"    class="nav-link" data-page="home">Home</a>
+      <a href="#" onclick="showPage('shop')"    class="nav-link" data-page="shop">Shop</a>
+      <a href="#" onclick="showPage('about')"   class="nav-link" data-page="about">About</a>
+      <a href="#" onclick="showPage('contact')" class="nav-link" data-page="contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE: HOME
+═══════════════════════════════════════════ -->
+<main>
+<section class="page active" id="page-home">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="hero-blob blob-3"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">✨ handmade with heart ♡</p>
+      <h1 class="hero-title">Crochet made<br><em>just for you</em></h1>
+      <p class="hero-sub">Each piece is lovingly crocheted by hand — keychains, totes, phone covers, and more. One-of-a-kind, made to order.</p>
+      <div class="hero-buttons">
+        <button class="btn btn-primary" onclick="showPage('shop')">Shop Now 🛍️</button>
+        <button class="btn btn-ghost" onclick="showPage('about')">Our Story</button>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="yarn-ball">🧶</div>
+      <div class="floating-item fi-1">🍓</div>
+      <div class="floating-item fi-2">🌸</div>
+      <div class="floating-item fi-3">⭐</div>
+      <div class="floating-item fi-4">🐰</div>
+    </div>
+  </div>
+
+  <!-- Categories strip -->
+  <section class="categories-section">
+    <h2 class="section-title">Browse by category</h2>
+    <div class="category-grid" id="categoryGrid">
+      <!-- Filled by JS -->
+    </div>
+  </section>
+
+  <!-- Bestsellers -->
+  <section class="featured-section">
+    <h2 class="section-title">✨ Bestsellers</h2>
+    <div class="product-grid" id="bestsellersGrid">
+      <!-- Filled by JS -->
+    </div>
+    <div class="centered">
+      <button class="btn btn-primary" onclick="showPage('shop')">View All Products →</button>
+    </div>
+  </section>
+
+  <!-- Cozy banner -->
+  <section class="banner-section">
+    <div class="banner-inner">
+      <p class="banner-icon">🧵</p>
+      <h3>Made to order, made with love</h3>
+      <p>Every item is crocheted especially for you. Just send a message and we'll create your perfect piece!</p>
+      <button class="btn btn-white" onclick="showPage('contact')">Get in Touch</button>
+    </div>
+  </section>
+
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE: SHOP
+═══════════════════════════════════════════ -->
+<section class="page" id="page-shop">
+  <div class="page-header">
+    <h1 class="page-title">The Shop 🛍️</h1>
+    <p class="page-sub">Every item is handmade and made to order — tap a product to learn more!</p>
+  </div>
+
+  <!-- Filter bar -->
+  <div class="filter-bar" id="filterBar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <!-- More buttons added by JS -->
+  </div>
+
+  <div class="product-grid shop-grid" id="shopGrid">
+    <!-- Filled by JS -->
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE: PRODUCT DETAIL
+═══════════════════════════════════════════ -->
+<section class="page" id="page-product">
+  <button class="back-btn" onclick="showPage('shop')">← Back to Shop</button>
+  <div class="product-detail" id="productDetail">
+    <!-- Filled by JS when a product is clicked -->
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE: ABOUT
+═══════════════════════════════════════════ -->
+<section class="page" id="page-about">
+  <div class="page-header">
+    <h1 class="page-title">About Us 🌸</h1>
+  </div>
+
+  <div class="about-layout">
+    <div class="about-image-wrap">
+      <div class="about-placeholder">
+        <!-- Replace this div with an <img src="images/your-photo.jpg" alt="Me crocheting"> -->
+        <div class="about-emoji-stack">
+          <span style="font-size:4rem">🧶</span>
+          <p style="color:#c06080; font-family: 'Playfair Display', serif; margin-top:0.5rem">Your photo here!</p>
+          <p style="font-size:0.8rem; color:#c8a0b0">Replace the placeholder in about section</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-text">
+      <!-- ✏️ UPDATE THIS SECTION with your own story! -->
+      <h2>Hi, I'm Anuradha! 👋</h2>
+      <p>Welcome to <strong>Unique Hand Crafted India</strong> — a small handmade shop where every stitch is made with love. I've been crocheting since 90's, and what started as a hobby quickly turned into something I wanted to share with the world.</p>
+      <p>Each piece is made by me, in my cozy little crafting corner, using soft and high-quality yarn. I love bright pastels, cute motifs, and making things that put a smile on people's faces.</p>
+      <p>Everything in my shop is <strong>made to order</strong>, so you're always getting something fresh and made just for you. I also take custom requests — just reach out!</p>
+
+      <div class="about-values">
+        <div class="value-card">
+          <span>✋</span>
+          <h4>100% Handmade</h4>
+          <p>Every stitch, by hand.</p>
+        </div>
+        <div class="value-card">
+          <span>💌</span>
+          <h4>Made to Order</h4>
+          <p>Fresh & personal, always.</p>
+        </div>
+        <div class="value-card">
+          <span>🎨</span>
+          <h4>Custom Colors</h4>
+          <p>Pick your palette!</p>
+        </div>
+      </div>
+
+      <button class="btn btn-primary" onclick="showPage('contact')">Say Hello! 👋</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE: CONTACT
+═══════════════════════════════════════════ -->
+<section class="page" id="page-contact">
+  <div class="page-header">
+    <h1 class="page-title">Get in Touch 💌</h1>
+    <p class="page-sub">Ready to order? Have a question? I'd love to hear from you!</p>
+  </div>
+
+  <div class="contact-layout">
+    <div class="contact-options" id="contactOptions">
+      <!-- Filled by JS using SHOP_INFO -->
+    </div>
+
+    <div class="contact-form-card">
+      <h3>Send a Message</h3>
+      <p class="form-note">Fill this out and I'll reply as soon as possible! 🌸</p>
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" id="contactName" placeholder="e.g. Sarah" />
+      </div>
+      <div class="form-group">
+        <label>What you'd like to order (or ask about)</label>
+        <textarea id="contactMsg" rows="4" placeholder="e.g. I'd love a pink bunny keychain and a daisy tote bag!"></textarea>
+      </div>
+      <button class="btn btn-primary full-width" onclick="sendContactMessage()">Send via Email 📨</button>
+      <p class="form-disclaimer">This opens your email app. Your info stays with you!</p>
+    </div>
+  </div>
+</section>
+
+</main><!-- end main -->
+
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-logo">
+      🧶 <strong>Unique Hand Crafted India</strong>
+      <p>handmade with heart ♡</p>
+    </div>
+    <nav class="footer-nav">
+      <a href="#" onclick="showPage('home')">Home</a>
+      <a href="#" onclick="showPage('shop')">Shop</a>
+      <a href="#" onclick="showPage('about')">About</a>
+      <a href="#" onclick="showPage('contact')">Contact</a>
+    </nav>
+    <p class="footer-copy">© 2025 Unique Hand Crafted India · All items handmade with love 🩷</p>
+  </div>
+</footer>
+
+<!-- Load product data first, then app logic -->
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
